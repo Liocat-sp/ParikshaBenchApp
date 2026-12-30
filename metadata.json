@@ -1,0 +1,6 @@
+{
+  "name": "Pariksha Test Engine",
+  "description": "Standalone Dart/Flutter CBT exam engine package (pariksha_test_engine v1.0.0) with interactive parity simulator, vector diagram renderer, and package exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

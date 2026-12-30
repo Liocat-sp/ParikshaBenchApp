@@ -1,0 +1,28 @@
+name: pariksha_test_engine
+description: >-
+  Reusable, standalone Dart/Flutter CBT exam engine for Android & iOS with
+  exact schema, scoring, proctoring, LaTeX rich-text, math plotting, and
+  procedural CustomPainter diagram parity with ParikshaBench v1.0.0.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_math_fork: ^0.7.2
+  lucide_icons: ^0.257.0
+  wakelock_plus: ^1.2.8
+  camera: ^0.11.0+2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  test: ^1.25.0
+
+flutter:
+  uses-material-design: true

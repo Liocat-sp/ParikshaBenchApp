@@ -1,0 +1,16 @@
+name: pariksha_example
+description: Minimal example app demonstrating pariksha_test_engine (MCQ, Numerical, Hindi/Urdu RTL, LaTeX, diagrams).
+publish_to: none
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pariksha_test_engine:
+    path: ../
+
+flutter:
+  uses-material-design: true
